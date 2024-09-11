@@ -1,9 +1,8 @@
 ## about
-I have recently finished an integrated Masters at the University of Oxford in Mathematics and Statistics. My thesis was on the use of Self Supervised Learning and Deep Mutual Learning for improving model robustness. 
+I am a PhD candiate with the European Centre for Mid Range Weather Forecasts (ECMWF) and the University of Reading, looking into hoe to make fit for purpose machine learning models that can be used at a global scale. Prior to this I achieved an integrated Masters at the University of Oxford in Mathematics and Statistics, with a final grade of a 2:1.
 
-This summer, I am working at the European Centre for Meidum-Range Weather Forecasts (ECMWF), attempting to use Machine Learning to improve flood inundation prediction.
 
-I want to use my career to improve the wellbeing of people as much as I can. Currently I believe that I can best do this by leveraging my statistical background to improve models in weather prediction, but I have also looked into [Global Health](https://walker.reading.ac.uk/karan-ruparell-visiting-the-walker-institute/) , and am open to projects in this area or any other area I might be a good fit for that also increases the well being of neglected groups. 
+I want to use my career to improve the wellbeing of people as much as I can. Currently I'm working on building machine learning models, particularly variations of Long Short Term Memory networks, to make more fit for purpose predictions of river discharge in rivers around the world. This is useful for agricultural work, renewable energy production, and flood preparation. I have also looked into [Global Health](https://walker.reading.ac.uk/karan-ruparell-visiting-the-walker-institute/) , and am open to projects in this area or any other area I might be a good fit for that also increases the well being of neglected groups. 
 
 ---
 
