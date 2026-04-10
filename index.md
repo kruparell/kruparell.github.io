@@ -9,7 +9,7 @@ I want to use my career to improve the wellbeing of people as much as I can. Cur
 
 ## Some research I have done
 
-- [**Over Parameterisation in Deep Learning** - A small introduction to popuplar theories on why Deep Learning works and experiments on model overfitting wit ResNet20](https://karrups.github.io/docs/OverParameterisation.pdf) <br>
+- [**Over Parameterisation in Deep Learning** - A small introduction to popuplar theories on why Deep Learning works and experiments on model overfitting with ResNet20](https://karrups.github.io/docs/OverParameterisation.pdf) <br>
 
 - [Streamlined versions of old **lecture notes** I made](https://karrups.github.io/lecture_notes.html)
 
