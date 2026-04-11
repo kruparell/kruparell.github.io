@@ -4,7 +4,7 @@ layout: default
 
 ## about me
 
-I am a PhD researcher in the [Department of Meteorology at the University of Reading](https://research.reading.ac.uk/meteorology/people/karan-ruparell/), working on using deep learning to improve global river streamflow prediction. I am supervised by [Dr Kieran Hunt](https://research.reading.ac.uk/meteorology/person/kieran-hunt/), [Prof. Hannah Cloke](https://research.reading.ac.uk/meteorology/person/hannah-cloke/), Prof. Christel Prudhomme, Prof. Florian Pappenberger, and Prof. Matthew Chantry.
+I am a PhD researcher in the [Department of Meteorology at the University of Reading](https://research.reading.ac.uk/meteorology/people/karan-ruparell/), working on using deep learning to improve global river streamflow prediction. I am supervised by [Dr Kieran Hunt](https://research.reading.ac.uk/meteorology/person/kieran-hunt/), [Prof. Hannah Cloke](https://research.reading.ac.uk/meteorology/person/hannah-cloke/), [Prof. Christel Prudhomme](https://www.ecmwf.int/en/about/who-we-are/staff-profiles/christel-prudhomme), [Prof. Florian Pappenberger](https://www.ecmwf.int/en/about/who-we-are/staff-profiles/florian-pappenberger), and [Prof. Matthew Chantry](https://www.ecmwf.int/en/about/who-we-are/staff-profiles/matthew-chantry).
 
 I am currently also a Google Student Researcher at [Google FloodHub](https://sites.research.google/floods/) in Zurich, supervised by Dr Grey Nearing, and a student trainee at [RIKEN](https://www.riken.jp/en/) in Kobe, supervised by Dr Tristan Hascoet, working on flash flood early warning systems as part of the PREVENIR project.
 
