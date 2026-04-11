@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title | default: site.title }}</title>
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        {% if site.logo %}
+          <img src="{{ site.logo | relative_url }}" alt="Logo" />
+        {% endif %}
+
+        <h1><a href="{{ '/' | absolute_url }}">{{ site.title }}</a></h1>
+
+        {% if site.description %}
+          <p>{{ site.description }}</p>
+        {% endif %}
+
+        <p>
+          <a href="mailto:{{ site.author.email }}">Email me</a><br>
+          <a href="https://www.linkedin.com/in/{{ site.social.linkedin }}/">LinkedIn</a><br>
+          <a href="https://scholar.google.com/citations?user={{ site.social.scholar }}">Google Scholar</a><br>
+          <a href="https://github.com/{{ site.social.github }}">GitHub</a><br>
+          <a href="https://bsky.app/profile/{{ site.social.bluesky }}">Bluesky</a><br>
+          <a href="{{ site.author.cv | relative_url }}">Download CV</a>
+        </p>
+      </header>
+
+      <section>
+        {{ content }}
+      </section>
+
+      <footer>
+        <p>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></p>
+      </footer>
+    </div>
+    <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
+  </body>
+</html>
