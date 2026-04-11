@@ -1,14 +1,15 @@
-## lecture notes
+---
+layout: default
+title: Notes
+---
 
+## Oxford lecture notes
 
-[Simulation Methods](https://github.com/karrups/karrups.github.io/blob/master/docs/Karan_Stream_Simulation_Methods.pdf)<br>
-Attended in 2023, taught by Dr Gonzalo Mena and Dr Jun Yang
+These are streamlined notes from courses I attended at the University of Oxford. They may contain errors — use at your own risk.
 
-[Numerical Parital Differential Equations](https://github.com/karrups/karrups.github.io/blob/master/docs/NumericalPDEs.pdf)<br>
-Attended in 2022, taught by Professor Endre Suli .<br>
-
-[Statistical Lifetime Models](https://github.com/karrups/karrups.github.io/blob/master/docs/StatisticalLifetimeModels.pdf)<br>
-Attended in 2022, taught by Professor David Steinsalts
-
-[Statistical Inference](https://github.com/karrups/karrups.github.io/blob/master/docs/StatisticalInference.pdf)<br>
-Attended in 2021, taught by Professor Francois Caron
+| Course | Year | Lecturer |
+|---|---|---|
+| [Simulation Methods](Karan_Stream_Simulation_Methods.pdf) | 2023 | Dr Gonzalo Mena & Dr Jun Yang |
+| [Numerical Partial Differential Equations](NumericalPDEs.pdf) | 2022 | Prof. Endre Süli |
+| [Statistical Lifetime Models](StatisticalLifetimeModels.pdf) | 2022 | Prof. David Steinsaltz |
+| [Statistical Inference](StatisticalInference.pdf) | 2021 | Prof. François Caron |
