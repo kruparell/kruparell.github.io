@@ -1,0 +1,59 @@
+- date: Nov 2026
+  text: "Presented recent work with ECMWF and Google Research on localising global flood models at the Anticipation Hub's [Community Conversation #40: New technology for anticipatory action](https://www.anticipation-hub.org/events/event/community-conversation-40-new-technology-for-anticipatory-action) ([recording](https://www.youtube.com/watch?v=Kjb8VPzuKTQ))."
+
+- date: Nov 2026
+  text: "Gave a talk on *Improving river streamflow forecasts using deep learning techniques* at the **AFESP Conference 2026** in Reading."
+
+- date: Oct 2026
+  text: "Attended the [14th Global Dialogue Platform on Anticipatory Humanitarian Action](https://www.preventionweb.net/event/14th-global-dialogue-platform-anticipatory-humanitarian-action) in Berlin on behalf of ECMWF and Google Research, and presented at the **Anticipation Hub × Google workshop on AI for Anticipatory Action**."
+
+- date: Oct 2026
+  text: "Co-hosted Prof. Landon Marston and Civil & Environmental Engineering students from Virginia Tech at **Google Research Zurich** to share Google Flood Hub's global flood forecasting work."
+
+- date: Aug 2026
+  text: "Spoke on **BBC Radio 5** about ongoing UK droughts and AI river-flow forecasting, alongside a [University of Reading Expert Comment](https://www.reading.ac.uk/news/2026/Expert-Comment/Droughts-unlikely-to-ease-soon-AI-models-show-expert-comments)."
+
+- date: Jul 2026
+  text: "Started as a Student Researcher at [Google Flood Hub](https://sites.research.google/floods/) in Zurich, supervised by Dr Grey Nearing."
+
+- date: Jul 2026
+  text: "New preprint on arXiv: [Joint distribution of upstream runoff governs downstream river-discharge prediction uncertainty in distributed ML models](https://arxiv.org/abs/2607.03217), from our work at RIKEN on routed river networks in Japan."
+
+- date: Jul 2026
+  text: "Co-organised a charity swing dance event at **Impact HUB Tokyo**, raising ¥38,000 (~161 malaria nets) for the Against Malaria Foundation."
+
+- date: Jun 2026
+  text: "New preprint in EGUsphere / HESS Discussions: [Do reservoir-influenced gauges need explicit consideration in machine learning models? A case study with Hydra-LSTM](https://doi.org/10.5194/egusphere-2026-2909)."
+
+- date: May 2026
+  text: "Presented [AI-generated ensemble river flow forecasting](https://doi.org/10.5194/egusphere-egu26-2804) at **EGU 2026** in Vienna and posted an [updated v2 preprint](https://doi.org/10.22541/essoar.176798041.13131338/v2)."
+
+- date: May 2026
+  text: "Started as a Student Trainee at [RIKEN](https://www.riken.jp/en/) in Kobe, Japan, working with Dr Tristan Hascoet and Prof. Takemasa Miyoshi on spatially joint ensemble river-flow forecasting for the PREVENIR flash-flood early warning project."
+
+- date: Jan 2026
+  text: "New preprint out: [AI-generated ensemble river flow forecasting: Using rollout and an additional noise input to build ensemble forecasts](https://doi.org/10.22541/essoar.176798041.13131338/v1)."
+
+- date: Nov 2025
+  text: "Co-organised the [University of Reading Charity Ball](https://rdg.today/uor-hosting-charity-ball-in-aid-of-helping-protect-families-from-malaria-next-month/) with the Effective Altruism, Swing Dance, and Ballroom & Latin societies, raising £1,133 (751 mosquito nets protecting 1,352 people) for the Against Malaria Foundation."
+
+- date: Oct 2025
+  text: "Took part in the **Hydro-ML Workshop** at ECMWF in Reading."
+
+- date: Summer 2025
+  text: "JSPS Summer Fellow at [Yamazaki Lab](https://hydro.iis.u-tokyo.ac.jp/index_en.html), University of Tokyo, working with Prof. Dai Yamazaki on global river-flow forecasting at reservoir-influenced gauges."
+
+- date: May 2025
+  text: "Represented ECMWF at the **AI for Anticipatory Action** conference and contributed to [A new era of hybrid hydrological forecasting at ECMWF](https://doi.org/10.5194/egusphere-egu25-11925) at **EGU 2025**."
+
+- date: Mar 2025
+  text: "Paper published in *Artificial Intelligence for the Earth Systems*: [Hydra-LSTM: A Semi-Shared Machine Learning Architecture for Prediction across Watersheds](https://doi.org/10.1175/AIES-D-24-0103.1)."
+
+- date: Jan 2025
+  text: "ECMWF Technical Memorandum published: [A Hydrologist's Guide to the CRPS](https://doi.org/10.21957/16101872b5)."
+
+- date: Winter 2024
+  text: "Visiting Scientist at [NCAR](https://ncar.ucar.edu/) in Boulder, Colorado, working with Prof. Andy Wood on multi-catchment and multi-lead-time ML models for river discharge prediction."
+
+- date: Sep 2023
+  text: "Started my PhD in the [AFESP programme](https://ourresearch.reading.ac.uk/earth-system-prediction/) at the University of Reading and ECMWF."

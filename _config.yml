@@ -1,7 +1,11 @@
 title: Karan Ruparell
-description: PhD Researcher in Machine Learning Hydrology | University of Reading
-theme: jekyll-theme-minimal
-logo: Karan_Cropped_2.jpg
+tagline: PhD Student · University of Reading
+affiliation: Visiting Scientist · ECMWF
+description: PhD Student in Machine Learning and Hydrology at the University of Reading (AFESP) and Visiting Scientist at ECMWF, building deep learning models for global river discharge and flood forecasting.
+url: "https://kruparell.github.io"
+baseurl: ""
+logo: /assets/img/profile.jpg
+markdown: kramdown
 
 author:
   name: Karan Ruparell
@@ -9,7 +13,13 @@ author:
   cv: /docs/CV/Karan_CV.pdf
 
 social:
-  github: KarRups
+  github: kruparell
   linkedin: karan-ruparell-810b86146
   scholar: EsX7YQoAAAAJ
   bluesky: karan-likes-river.bsky.social
+  orcid: 0009-0005-9269-2466
+
+exclude:
+  - STYLE_GUIDE.md
+  - README.md
+  - LICENSE

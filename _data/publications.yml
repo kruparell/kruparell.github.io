@@ -1,0 +1,123 @@
+- id: ruparell2026joint
+  tag: arXiv
+  year: 2026
+  title: "Joint distribution of upstream runoff governs downstream river-discharge prediction uncertainty in distributed ML models"
+  authors: "<span class=\"self-author\">Ruparell, K.</span>, Hascoet, T., Miyoshi, T., Hunt, K. M. R., Cloke, H. L., Prudhomme, C., &amp; Pappenberger, F."
+  venue: "arXiv preprint arXiv:2607.03217"
+  links:
+    - label: arXiv
+      url: "https://arxiv.org/abs/2607.03217"
+    - label: PDF
+      url: "https://arxiv.org/pdf/2607.03217"
+  bibtex: |
+    @article{ruparell2026joint,
+      title   = {Joint distribution of upstream runoff governs downstream river-discharge prediction uncertainty in distributed ML models},
+      author  = {Ruparell, Karan and Hascoet, Tristan and Miyoshi, Takemasa and Hunt, Kieran M. R. and Cloke, Hannah L. and Prudhomme, Christel and Pappenberger, Florian},
+      journal = {arXiv preprint arXiv:2607.03217},
+      year    = {2026},
+      url     = {https://arxiv.org/abs/2607.03217}
+    }
+
+- id: ruparell2026reservoirs
+  tag: HESSD
+  year: 2026
+  title: "Do reservoir-influenced gauges need explicit consideration in machine learning models? A case study with Hydra-LSTM"
+  authors: "<span class=\"self-author\">Ruparell, K.</span>, Yamazaki, D., Hunt, K., Cloke, H., Prudhomme, C., Pappenberger, F., &amp; Chantry, M."
+  venue: "EGUsphere / Hydrology and Earth System Sciences Discussions (Preprint)"
+  links:
+    - label: Preprint
+      url: "https://doi.org/10.5194/egusphere-2026-2909"
+    - label: Code
+      url: "https://github.com/kruparell/UK_Forecasting_With_HydraLSTM"
+  bibtex: |
+    @article{ruparell2026reservoirs,
+      title   = {Do reservoir-influenced gauges need explicit consideration in machine learning models? A case study with Hydra-LSTM},
+      author  = {Ruparell, Karan and Yamazaki, Dai and Hunt, Kieran and Cloke, Hannah and Prudhomme, Christel and Pappenberger, Florian and Chantry, Matthew},
+      journal = {EGUsphere},
+      year    = {2026},
+      doi     = {10.5194/egusphere-2026-2909}
+    }
+
+- id: ruparell2026ensemble
+  tag: ESSOAr
+  year: 2026
+  title: "AI-generated ensemble river flow forecasting: Using rollout and an additional noise input to build ensemble forecasts"
+  authors: "<span class=\"self-author\">Ruparell, K.</span>, Hunt, K. M. R., Cloke, H., Prudhomme, C., Pappenberger, F., &amp; Chantry, M."
+  venue: "ESS Open Archive Preprint (v2)"
+  links:
+    - label: Preprint
+      url: "https://doi.org/10.22541/essoar.176798041.13131338/v2"
+    - label: EGU26 Abstract
+      url: "https://doi.org/10.5194/egusphere-egu26-2804"
+    - label: Code
+      url: "https://github.com/kruparell/Ensemble_Forecasting-Rollout-and-Diffusion"
+  bibtex: |
+    @article{ruparell2026ensemble,
+      title   = {AI-generated ensemble river flow forecasting: Using rollout and an additional noise input to build ensemble forecasts},
+      author  = {Ruparell, Karan and Hunt, Kieran M. R. and Cloke, Hannah and Prudhomme, Christel and Pappenberger, Florian and Chantry, Matthew},
+      journal = {ESS Open Archive},
+      year    = {2026},
+      doi     = {10.22541/essoar.176798041.13131338/v2}
+    }
+
+- id: ruparell2025hydra
+  tag: AIES
+  year: 2025
+  title: "Hydra-LSTM: A Semi-Shared Machine Learning Architecture for Prediction across Watersheds"
+  authors: "<span class=\"self-author\">Ruparell, K.</span>, Marks, R. J., Wood, A. W., Hunt, K. M. R., Cloke, H. L., Prudhomme, C., Pappenberger, F., &amp; Chantry, M."
+  venue: "Artificial Intelligence for the Earth Systems, 4(3)"
+  links:
+    - label: Paper
+      url: "https://doi.org/10.1175/AIES-D-24-0103.1"
+    - label: Code
+      url: "https://github.com/kruparell/Hydra_LSTM-River-Flow-Forecasting-in-the-Northern-US"
+  bibtex: |
+    @article{ruparell2025hydra,
+      title   = {Hydra-LSTM: A Semi-Shared Machine Learning Architecture for Prediction across Watersheds},
+      author  = {Ruparell, Karan and Marks, Robert J. and Wood, Andy W. and Hunt, Kieran M. R. and Cloke, Hannah L. and Prudhomme, Christel and Pappenberger, Florian and Chantry, Matthew},
+      journal = {Artificial Intelligence for the Earth Systems},
+      volume  = {4},
+      number  = {3},
+      year    = {2025},
+      doi     = {10.1175/AIES-D-24-0103.1}
+    }
+
+- id: ruparell2025crps
+  tag: ECMWF
+  year: 2025
+  title: "A Hydrologist's Guide to the CRPS"
+  authors: "<span class=\"self-author\">Ruparell, K.</span>, Hunt, K. M. R., Cloke, H. L., Prudhomme, C., Pappenberger, F., &amp; Chantry, M."
+  venue: "ECMWF Technical Memorandum"
+  links:
+    - label: Technical Memo
+      url: "https://doi.org/10.21957/16101872b5"
+    - label: ECMWF Library
+      url: "https://www.ecmwf.int/en/elibrary/81707-hydrologists-guide-crps"
+  bibtex: |
+    @techreport{ruparell2025crps,
+      title       = {A Hydrologist's Guide to the CRPS},
+      author      = {Ruparell, Karan and Hunt, Kieran M. R. and Cloke, Hannah L. and Prudhomme, Christel and Pappenberger, Florian and Chantry, Matthew},
+      institution = {European Centre for Medium-Range Weather Forecasts (ECMWF)},
+      type        = {Technical Memorandum},
+      year        = {2025},
+      doi         = {10.21957/16101872b5}
+    }
+
+- id: matthews2025hybrid
+  tag: EGU25
+  year: 2025
+  title: "A new era of hybrid hydrological forecasting at ECMWF"
+  authors: "Matthews, G., Baugh, C., Chantry, M., Mazzetti, C., Mosaffa, H., Pinnington, E., Raoult, N., <span class=\"self-author\">Ruparell, K.</span>, Taccari, M.-L., Pappenberger, F., &amp; Prudhomme, C."
+  venue: "EGU General Assembly 2025 (EGU25-11925)"
+  links:
+    - label: Abstract
+      url: "https://doi.org/10.5194/egusphere-egu25-11925"
+  bibtex: |
+    @inproceedings{matthews2025hybrid,
+      title     = {A new era of hybrid hydrological forecasting at ECMWF},
+      author    = {Matthews, Gwyneth and Baugh, Calum and Chantry, Matthew and Mazzetti, Cinzia and Mosaffa, Hamidreza and Pinnington, Ewan and Raoult, Nina and Ruparell, Karan and Taccari, Maria-Luisa and Pappenberger, Florian and Prudhomme, Christel},
+      booktitle = {EGU General Assembly 2025},
+      pages     = {EGU25--11925},
+      year      = {2025},
+      doi       = {10.5194/egusphere-egu25-11925}
+    }

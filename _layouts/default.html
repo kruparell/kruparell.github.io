@@ -1,43 +1,210 @@
 <!DOCTYPE html>
-<html lang="en-US">
+<html lang="en-GB">
   <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title | default: site.title }}</title>
-    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+    <title>{% if page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · PhD Student in AI &amp; Hydrology | University of Reading &amp; ECMWF{% endif %}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="author" content="{{ site.author.name | escape }}">
+    <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ site.title }} · PhD Student in AI &amp; Hydrology">
+    <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+    <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+    <meta property="og:image" content="{{ site.logo | absolute_url }}">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ site.title }} · PhD Student in AI &amp; Hydrology">
+    <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
+    <meta name="twitter:image" content="{{ site.logo | absolute_url }}">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "{{ site.author.name | escape }}",
+        "url": "{{ site.url }}/",
+        "image": "{{ site.logo | absolute_url }}",
+        "jobTitle": "PhD Student & Visiting Scientist",
+        "description": "{{ site.description | escape }}",
+        "affiliation": [
+          {
+            "@type": "Organization",
+            "name": "University of Reading",
+            "url": "https://research.reading.ac.uk/meteorology/people/karan-ruparell/"
+          },
+          {
+            "@type": "Organization",
+            "name": "European Centre for Medium-Range Weather Forecasts (ECMWF)",
+            "url": "https://www.ecmwf.int/"
+          }
+        ],
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "University of Oxford"
+        },
+        "sameAs": [
+          "https://scholar.google.com/citations?user={{ site.social.scholar }}",
+          "https://github.com/{{ site.social.github }}",
+          "https://www.linkedin.com/in/{{ site.social.linkedin }}/",
+          "https://bsky.app/profile/{{ site.social.bluesky }}",
+          "https://orcid.org/{{ site.social.orcid }}",
+          "https://research.reading.ac.uk/meteorology/people/karan-ruparell/"
+        ]
+      }
+    </script>
+
+    <script>
+      (function () {
+        var stored = null;
+        try {
+          stored = localStorage.getItem("theme");
+        } catch (e) {}
+        var preferred = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", stored || preferred);
+      })();
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B2E59'/%3E%3Crect y='28' width='32' height='4' fill='%23007DB8'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='sans-serif' font-size='14' font-weight='600' fill='%23FFFFFF'%3EKR%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
   </head>
   <body>
-    <div class="wrapper">
-      <header>
-        {% if site.logo %}
-          <img src="{{ site.logo | relative_url }}" alt="Logo" />
-        {% endif %}
+    <div class="site-wrapper">
+      <aside class="sidebar" aria-label="Profile and navigation">
+        <div class="sidebar-identity">
+          {% if site.logo %}
+            <img class="profile-photo" src="{{ site.logo | relative_url }}" alt="Portrait of {{ site.author.name }}" width="144" height="144">
+          {% endif %}
+          <div>
+            <h1 class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+            <p class="site-subtitle">
+              {{ site.tagline }}
+              <span class="site-affiliation">{{ site.affiliation }}</span>
+            </p>
+          </div>
+        </div>
 
-        <h1><a href="{{ '/' | absolute_url }}">{{ site.title }}</a></h1>
+        <nav class="section-nav" aria-label="Page sections">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#updates">Updates</a></li>
+            <li><a href="#publications">Publications</a></li>
+            <li><a href="#experience">Experience</a></li>
+          </ul>
+        </nav>
 
-        {% if site.description %}
-          <p>{{ site.description }}</p>
-        {% endif %}
+        <ul class="contact-list" aria-label="External profiles and contact">
+          <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+          <li><a href="https://scholar.google.com/citations?user={{ site.social.scholar }}" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://github.com/{{ site.social.github }}" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/{{ site.social.linkedin }}/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://bsky.app/profile/{{ site.social.bluesky }}" target="_blank" rel="noopener">Bluesky</a></li>
+          <li><a href="https://orcid.org/{{ site.social.orcid }}" target="_blank" rel="noopener">ORCID</a></li>
+          <li><a href="{{ site.author.cv | relative_url }}">Download CV</a></li>
+        </ul>
 
-        <p>
-          <a href="mailto:{{ site.author.email }}">Email me</a><br>
-          <a href="https://www.linkedin.com/in/{{ site.social.linkedin }}/">LinkedIn</a><br>
-          <a href="https://scholar.google.com/citations?user={{ site.social.scholar }}">Google Scholar</a><br>
-          <a href="https://github.com/{{ site.social.github }}">GitHub</a><br>
-          <a href="https://bsky.app/profile/{{ site.social.bluesky }}">Bluesky</a><br>
-          <a href="{{ site.author.cv | relative_url }}">Download CV</a>
-        </p>
-      </header>
+        <button type="button" id="theme-toggle" class="btn-rect theme-toggle" aria-label="Toggle colour theme">Dark theme</button>
+      </aside>
 
-      <section>
+      <main class="content">
         {{ content }}
-      </section>
 
-      <footer>
-        <p>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></p>
-      </footer>
+        <footer class="site-footer">
+          <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
+          <span>Reading, UK</span>
+        </footer>
+      </main>
     </div>
-    <script src="{{ '/assets/js/scale.fix.js' | relative_url }}"></script>
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        var toggleBtn = document.getElementById("theme-toggle");
+
+        function syncThemeButton() {
+          if (!toggleBtn) return;
+          var current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+          toggleBtn.textContent = current === "dark" ? "Light theme" : "Dark theme";
+          toggleBtn.setAttribute("aria-pressed", current === "dark" ? "true" : "false");
+        }
+
+        if (toggleBtn) {
+          syncThemeButton();
+          toggleBtn.addEventListener("click", function () {
+            var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+            root.setAttribute("data-theme", next);
+            try {
+              localStorage.setItem("theme", next);
+            } catch (e) {}
+            syncThemeButton();
+          });
+        }
+
+        var updatesBtn = document.getElementById("toggle-updates-btn");
+        var updatesTable = document.getElementById("updates-table");
+        if (updatesBtn && updatesTable) {
+          updatesBtn.addEventListener("click", function () {
+            var expanded = updatesTable.classList.toggle("is-expanded");
+            var total = updatesBtn.getAttribute("data-total") || "";
+            updatesBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+            updatesBtn.textContent = expanded ? "Show fewer updates" : "Show all " + total + " updates";
+          });
+        }
+
+        var bibButtons = document.querySelectorAll("[data-bibtex-toggle]");
+        bibButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var targetId = btn.getAttribute("data-bibtex-toggle");
+            var drawer = document.getElementById(targetId);
+            if (!drawer) return;
+            var isHidden = drawer.hasAttribute("hidden");
+            if (isHidden) {
+              drawer.removeAttribute("hidden");
+              btn.setAttribute("aria-expanded", "true");
+            } else {
+              drawer.setAttribute("hidden", "");
+              btn.setAttribute("aria-expanded", "false");
+            }
+          });
+        });
+
+        var copyButtons = document.querySelectorAll("[data-bibtex-copy]");
+        copyButtons.forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            var targetId = btn.getAttribute("data-bibtex-copy");
+            var codeEl = document.getElementById(targetId);
+            if (!codeEl) return;
+            var text = codeEl.textContent.trim();
+
+            function indicateCopied() {
+              var original = btn.textContent;
+              btn.textContent = "Copied";
+              setTimeout(function () {
+                btn.textContent = original;
+              }, 1600);
+            }
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).then(indicateCopied).catch(function () {});
+            } else {
+              var area = document.createElement("textarea");
+              area.value = text;
+              area.style.position = "fixed";
+              area.style.opacity = "0";
+              document.body.appendChild(area);
+              area.select();
+              try {
+                document.execCommand("copy");
+                indicateCopied();
+              } catch (e) {}
+              document.body.removeChild(area);
+            }
+          });
+        });
+      })();
+    </script>
   </body>
 </html>
